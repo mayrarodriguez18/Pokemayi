@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Pokemayi - Lista de Nombres</title>
+	<link rel="stylesheet" href="../app/css/style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+	<style>
+		.list-header { display:flex; justify-content:space-between; align-items:center; }
+	</style>
+    
+    
+</head>
+<body>
+	<header>
+		<div class="list-header">
+			<h1>Pokemayi · Listado completo de Pokémon</h1>
+			<a href="../index.html">← Volver al inicio</a>
+		</div>
+	</header>
+
+	<main>
+		<p>Haz clic en un nombre para ver sus detalles.</p>
+
+		<div style="display:flex; gap:12px; align-items:center; margin:8px 0 16px 0;">
+			<input id="search-input" type="text" placeholder="Buscar por nombre o ID" style="flex:1; padding:8px;">
+			<button id="clear-search">Limpiar</button>
+		</div>
+
+		<div id="pokemon-list-scroll"><p>Cargando...</p></div>
+
+		<div style="display:flex; gap:12px; align-items:center; justify-content:flex-end; margin-top:12px;">
+			<button id="prev-page">Anterior</button>
+			<span id="page-info">Página 1</span>
+			<button id="next-page">Siguiente</button>
+		</div>
+	</main>
+
+	<script src="../js/script.js"></script>
+</body>
+</html>
